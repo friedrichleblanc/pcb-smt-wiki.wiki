@@ -17,7 +17,7 @@ in 1903, a German inventor named Albert Hanson was working on telephone systems 
 
 
 <img width="380" height="133" alt="image" src="https://github.com/user-attachments/assets/77d1623a-11f4-4245-b1c5-ff19da1fd308" /> 
-<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/fd45cdf1-7cb0-4273-940d-89e8125a4847" />
+<img width="250" height="350" alt="image" src="https://github.com/user-attachments/assets/fd45cdf1-7cb0-4273-940d-89e8125a4847" />
 
 
 
