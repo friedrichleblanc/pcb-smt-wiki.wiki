@@ -20,8 +20,8 @@ in 1903, a German inventor named Albert Hanson was working on telephone systems 
 
 *Albert Hanson's original 1903 patent drawing (left) and Albert Hanson himself (right)*
 
-in 1930s, engineer named Paul Eisler 
-
+in 1930s, an Austrian engineer named Paul Eisler was working with Radios in Britain. Tangled wires were nightmare in Radios exactly like Albert Hanson faced while working on Telephones. He had a genius opinion: what if we could print electrical connections onto a flat board (just like printing ink) on paper instead of wiring everything by hand. He built first real working PCB and used it inside a radio set.
+<img width="400" height="450" alt="image" src="https://github.com/user-attachments/assets/3d12e804-4377-4963-b6b6-3468d55cd550" />
 
 
 
