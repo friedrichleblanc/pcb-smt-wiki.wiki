@@ -20,6 +20,8 @@ in 1903, a German inventor named Albert Hanson was working on telephone systems 
 
 *Albert Hanson's original 1903 patent drawing (left) and Albert Hanson himself (right)*
 
+in 1930s, engineer named Paul Eisler 
+
 
 
 
