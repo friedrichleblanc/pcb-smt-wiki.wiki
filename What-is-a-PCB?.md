@@ -1,3 +1,5 @@
+
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 ## What is a PCB?
 
 PCB is abbreviation for Printed Circuit Board. It is the "_green thing_" in almost all consumer electronics. 
@@ -33,6 +35,7 @@ Sadly, he could never see him being called Father of the PCB.
 
 **In the 1980s**, the Industry was revolutionized by [Surface-Mount Technology](url) . Rather than pushing legs in to drilled holes, components were placed directly onto the surface of the board. This made electronics smaller, cheaper and faster to produce. Mobile phones, computers, and electronic devices we use today would not exist without SMT.
 
+**Today** most PCBs differ a lot from what Paul Eisler's PCBs. Today even elementary PCB can have more than 12 layers stacked on each other and components so tiny that you can't even see with naked eye. Manufacturing 
 
 
 
