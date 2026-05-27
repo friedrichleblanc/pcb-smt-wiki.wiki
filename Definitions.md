@@ -1,3 +1,4 @@
+## Solder Mask
 A solder mask is thin protective coating that covers copper on a PCB. 
 
 It basically acts like nail polish which protects the copper from couple of things such as [rust](url), [corrosion](url), [Short circuits](url), [dirt](url), and [moisture](url). Solder masks come in different colors: 
