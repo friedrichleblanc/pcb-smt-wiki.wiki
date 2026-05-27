@@ -39,14 +39,14 @@ I believe that the PCB is one of the most important inventions in the history of
 
 ## Types of PCBs
 
-# Single Layer PCB - one copper layer, simplest , cheapest, used in basic electronics.
+###  Single Layer PCB - one copper layer, simplest , cheapest, used in basic electronics.
 It consists only one copper layer on one side of the board, on the other side plain FR4(urlFR4) and no copper. All components and traces are places on the same side thus traces have limitations in design because they can't cross each other. It is mainly used in calculators, simple power supplies, LED lights, cheap toys and etc. Costwise it is cheapest PCB to manufacture.
 
-# Double Layer PCB - 
+###  Double Layer PCB - 
 This time it has copper on the both sides of the board. Two side connect through vias(url that's how they carry signals from one side to other). Because traces can cross by using both sides, we have oppurtunity to create more flexible design. It is most common PCB type, used in Arduino(url) boards, simple consumer electronics, and industrial controls. Slightly more expensive than single layer but still quite affordable
 
 
-# Multi Layer PCB(url)
+###  Multi Layer PCB(url)
 This type of PCB has 4, 6, 8 or more copper layers stacked and laminated(url) together. Boards communicate with each other using vias, blind vias , and buried vias. We need Multi Layer PCB because when having complicated designes, two layers are not enough. Outer layers are used for signals and inner layers usually dedicated to power and ground in order to have cleaner power delivery, less noise, better signal integrity.  It is used in smartphones, laptops, GPUs, CPUs, anything complex and needs to be compact. Cost is significantly more expensive than Single and Double layer, and price increases with the layer count
 
 
