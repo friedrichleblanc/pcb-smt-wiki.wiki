@@ -1,3 +1,5 @@
+# PCB
+
 ## Solder Mask
 A solder mask is thin protective coating that covers copper on a PCB. 
 
@@ -65,6 +67,17 @@ The white texts and sumbos printed on top of the solder mask. Used to label of t
 <img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/541a9c53-4d52-4347-844e-41337a9ac03a" />
 
 [interesting](https://www.reddit.com/r/electronics/comments/7k5qb9/found_some_silk_screen_art_at_work_today_has/)
+
+## Gerber File
+
+File Format used for saving PCB designs and sharing them with manufacturers for production.
+
+## Lamination 
+
+The process of making single board from multiple layers using heat and pressure.
+
+
+
 
 
 
