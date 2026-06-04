@@ -52,6 +52,9 @@ This time it has copper on the both sides of the board. Two side connect through
 
 This type of PCB has 4, 6, 8 or more copper layers stacked and laminated together. Boards communicate with each other using vias, blind vias , and buried vias. We need Multi Layer PCB because when have complicated designes and two layers are not enough. Outer layers are used for signals and inner layers usually dedicated to power and ground in order to have cleaner power delivery, less noise, better signal integrity.  It is used in smartphones, laptops, GPUs, CPUs, anything complex and needs to be compact. Cost is significantly more expensive than Single and Double layer, and price increases by the layer count.
 
+### Flexible PCB
+
+Type of PCB that can be bend and flex without breaking. It is made of [ployimide](https://en.wikipedia.org/wiki/Polyimide) (flexible plastic material) instead of FR4. We need Flexible PCBs because some products need electronics in tight 
 
 
 
