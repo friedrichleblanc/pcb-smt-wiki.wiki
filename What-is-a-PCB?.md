@@ -54,7 +54,13 @@ This type of PCB has 4, 6, 8 or more copper layers stacked and laminated togethe
 
 ### Flexible PCB
 
-Type of PCB that can be bend and flex without breaking. It is made of [ployimide](https://en.wikipedia.org/wiki/Polyimide) (flexible plastic material) instead of FR4. We need Flexible PCBs because some products need electronics in tight 
+This type of PCB can bend and flex without snapping. It is made of [ployimide](https://en.wikipedia.org/wiki/Polyimide) (flexible plastic material) instead of FR4. We need Flexible PCBs because some products need electronics in curved spaces where a rigid board can't fit. Flexible PCBs are used in smartphone cameras, laptop hinges, medical devices.
+
+### Rigid-Flex PCB
+
+Rigid-Flex PCBs combine both rigid and flexible sections in one single board. Rigid part holds 
+
+
 
 
 
