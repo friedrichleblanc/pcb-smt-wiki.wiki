@@ -12,7 +12,7 @@ Green - Black - Red - White - Yellow.
 
 ## FR4
 
-It is the most common PCB base material. FR stands for Flame Retardant and 4 is grade number. It is made of woven fiberglass cloth soaked in epoxy resin. It is hard, durable, cheap and does not catch fire easily. Most of the PCBs you see is FR4.
+It is the most common PCB base material. FR stands for Flame Retardant and 4 is grade number. It is made of woven fiberglass cloth soaked in epoxy resin. It is hard, durable, cheap and doesn't catch fire easily. Most of the PCBs you see is FR4.
 
 <img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/7056fbcc-dc27-4658-b0fd-2d30ca0bd0da" />
 
