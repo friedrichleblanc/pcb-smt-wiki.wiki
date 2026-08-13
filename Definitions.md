@@ -1,10 +1,9 @@
 # PCB
 
 ## Solder Mask
-A solder mask is thin protective coating that covers copper on a PCB. 
+A solder mask is a thin protective coating layer, covering and shielding the surface of the printed circuit (PCB) from various physical damages that may occur such as [rust](url), [corrosion](url), [Short circuits](url), [dirt](url), and [moisture](url); but also helps preventing some production errors such as [solder bridges](url) forming (if contacts are too close together, or connected through a conductive surface).
 
-It basically acts like nail polish which protects the copper from couple of things such as [rust](url), [corrosion](url), [Short circuits](url), [dirt](url), and [moisture](url). Solder masks come in different colors: 
-
+It basically acts like a nail polish to the PCB, and may come in different colors:
 Green - Black - Red - White - Yellow.
 
 
@@ -24,19 +23,19 @@ It is older and cheaper than FR4. FR2 is made of paper soaking in phenolic resin
 
 ## Trace
 
-A thin copper path on a PCB that carries electrical singal between components.
+A thin copper path on a PCB that carries electrical signal between components.
 
 <img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/35ea42d9-e939-42ac-be59-3880d7335593" />
 
 ## Pad
 
-A small exposed copper area on the PCB 
+An exposed copper contact on the PCB, may include a hole (depending on the mounting technology used), used for component placement. Comes in a variety of shapes and sizes, depending on the purpose of the PCB, but still serves the same purpose.
 
 <img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/fc7c545b-26d0-42f9-83a7-15e626812c75" />
 
 ## Plane 
 
-A large copper area that covers most of the layer. Plane usually used for ground or power.
+A large copper area that covers most of the layer. Plane is usually used for ground or power.
 
 ## Via 
 
